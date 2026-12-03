@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-
 <html lang="pt-BR">
 
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1" name="viewport" />
-    <title>Fiel Pontos | Clube de vantagens</title>
+    <title>
+        Fiel Pontos | Clube de vantagens
+    </title>
     <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet" />
@@ -15,75 +16,108 @@
 <body>
     <header>
         <section name="barra-navegacao">
-            <nav class="navbar navbar-dark bg-dark fixed-top">
+            <nav class="navbar navbar-dark bg-dark sticky-top">
                 <div class="container">
                     <a class="navbar-brand" href="#">
-                        <img alt="Logo Marca" height="45px" src="./assets/logo_claro.png" width="45px" />
+                        <img alt="Logo Marca" class="img-fluid" height="45px" src="./assets/logo_claro.png"
+                            width="45px" />
                     </a>
                     <div class="img-responsive">
-                        <img alt="Letreiro Marca" src="./assets/letreiro-claro.png" width="220px" />
+                        <img alt="Letreiro Marca" class="img-fluid" src="./assets/letreiro-claro.png" width="220px" />
                     </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-instagram text-white"></i></h4>
+                    <div class="d-none d-lg-block">
+                        <h4>
+                            <i class="bi bi-instagram text-white">
+                            </i>
+                        </h4>
                     </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-youtube text-white"></i></h4>
+                    <div class="d-none d-lg-block">
+                        <h4>
+                            <i class="bi bi-youtube text-white">
+                            </i>
+                        </h4>
                     </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-facebook text-white"></i></h4>
+                    <div class="d-none d-lg-block">
+                        <h4>
+                            <i class="bi bi-facebook text-white">
+                            </i>
+                        </h4>
                     </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-tiktok text-white"></i></h4>
+                    <div class="d-none d-lg-block">
+                        <h4>
+                            <i class="bi bi-tiktok text-white">
+                            </i>
+                        </h4>
                     </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-twitter text-white"></i></h4>
+                    <div class="d-none d-lg-block">
+                        <h4>
+                            <i class="bi bi-twitter text-white">
+                            </i>
+                        </h4>
                     </div>
                     <div class="dropdown">
                         <button aria-expanded="false" class="btn btn-success dropdown-toggle" data-bs-toggle="dropdown"
                             type="button">
-                            <i class="bi bi-piggy-bank-fill"></i>
+                            <i class="bi bi-piggy-bank-fill">
+                            </i>
                             Sua Reserva
                         </button>
                         <ul class="dropdown-menu dropdown-menu-dark">
-                            <li><a class="dropdown-item active" href="#">Saldo da Conta</a></li>
-                            <li><a class="dropdown-item" href="#">Transações</a></li>
-                            <li><a class="dropdown-item" href="#">CashBack</a></li>
+                            <li>
+                                <a class="dropdown-item active" href="./dashboard.html">
+                                    Saldo da Conta
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="./dashboard.html">
+                                    Transações
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="./dashboard.html">
+                                    CashBack
+                                </a>
+                            </li>
                             <li>
                                 <hr class="dropdown-divider" />
                             </li>
-                            <li><a class="dropdown-item" href="#">Sair do Perfil</a></li>
                         </ul>
                     </div>
-                    <button aria-controls="offcanvasNavbar" aria-label="Toggle navigation" class="navbar-toggler"
+                    <button aria-controls="offcanvasNavbar" aria-label="Abrir login" class="navbar-toggler"
                         data-bs-target="#offcanvasNavbar" data-bs-toggle="offcanvas" type="button">
-                        <span class="navbar-toggler-icon"></span>
+                        <span class="navbar-toggler-icon">
+                        </span>
+                        Entrar
                     </button>
                     <div aria-labelledby="offcanvasNavbarLabel" class="offcanvas offcanvas-end text-bg-dark"
                         id="offcanvasNavbar" tabindex="-1">
                         <div class="offcanvas-header">
-                            <img alt="Marca Digital" src="./assets/letreiro-claro.png" width="220px" />
-                            <button aria-label="Close" class="btn-close" data-bs-dismiss="offcanvas"
-                                type="button"></button>
+                            <img alt="Marca Digital" class="img-fluid" src="./assets/letreiro-claro.png"
+                                width="220px" />
+                            <button aria-label="Close" class="btn-close" data-bs-dismiss="offcanvas" type="button">
+                            </button>
                         </div>
                         <div class="offcanvas-body">
                             <hr />
                             <div>
                                 <div class="input-group mb-3">
-                                    <span class="input-group-text" id="inputGroup-sizing-default">Email</span>
-                                    <input aria-describedby="inputGroup-sizing-default"
-                                        aria-label="Sizing example input" class="form-control" id="emailLogin"
-                                        type="email" />
+                                    <span class="input-group-text" id="login-label-0">
+                                        Email
+                                    </span>
+                                    <input aria-describedby="login-label-0" aria-label="Sizing example input"
+                                        class="form-control" id="emailLogin" type="email" />
                                 </div>
                                 <div class="input-group mb-3">
-                                    <span class="input-group-text" id="inputGroup-sizing-default">Senha</span>
-                                    <input aria-describedby="inputGroup-sizing-default"
-                                        aria-label="Sizing example input" class="form-control" id="senhaLogin"
-                                        type="password" />
+                                    <span class="input-group-text" id="login-label-1">
+                                        Senha
+                                    </span>
+                                    <input aria-describedby="login-label-1" aria-label="Sizing example input"
+                                        class="form-control" id="senhaLogin" type="password" />
                                 </div>
                                 <div class="d-grid gap-2">
-                                    <button class="btn btn-success" onclick="initializeLogin()"
-                                        type="button">Login</button>
-                                    <button class="btn btn-outline-success" type="button">Cadastrar</button>
+                                    <button class="btn btn-success" onclick="initializeLogin()" type="button">
+                                        Login
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -94,165 +128,223 @@
     </header>
     <main>
         <section name="slide-show">
-            <div class="container" style="margin-top: 100px;">
+            <div class="container mt-3">
                 <div class="carousel slide" data-bs-interval="4500" data-bs-ride="carousel"
                     id="carouselExampleIndicators">
                     <div class="carousel-indicators">
                         <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0"
-                            data-bs-target="#carouselExampleIndicators" type="button"></button>
+                            data-bs-target="#carouselExampleIndicators" type="button">
+                        </button>
                         <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#carouselExampleIndicators"
-                            type="button"></button>
+                            type="button">
+                        </button>
                         <button aria-label="Slide 3" data-bs-slide-to="2" data-bs-target="#carouselExampleIndicators"
-                            type="button"></button>
+                            type="button">
+                        </button>
                     </div>
                     <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <img alt="Promoção Banner 1" class="d-block w-100" src="./assets/banner1.png" />
+                            <img alt="Promoção Banner 1" class="d-block w-100 img-fluid" src="./assets/banner1.png" />
                         </div>
                         <div class="carousel-item">
-                            <img alt="Promoção Banner 2" class="d-block w-100" src="./assets/banner2.png" />
+                            <img alt="Promoção Banner 2" class="d-block w-100 img-fluid" src="./assets/banner2.png" />
                         </div>
                         <div class="carousel-item">
-                            <img alt="Promoção Banner 3" class="d-block w-100" src="./assets/banner3.png" />
+                            <img alt="Promoção Banner 3" class="d-block w-100 img-fluid" src="./assets/banner3.png" />
                         </div>
                     </div>
                     <button class="carousel-control-prev" data-bs-slide="prev"
                         data-bs-target="#carouselExampleIndicators" type="button">
-                        <span aria-hidden="true" class="carousel-control-prev-icon"></span>
-                        <span class="visually-hidden">Anterior</span>
+                        <span aria-hidden="true" class="carousel-control-prev-icon">
+                        </span>
+                        <span class="visually-hidden">
+                            Anterior
+                        </span>
                     </button>
                     <button class="carousel-control-next" data-bs-slide="next"
                         data-bs-target="#carouselExampleIndicators" type="button">
-                        <span aria-hidden="true" class="carousel-control-next-icon"></span>
-                        <span class="visually-hidden">Próximo</span>
+                        <span aria-hidden="true" class="carousel-control-next-icon">
+                        </span>
+                        <span class="visually-hidden">
+                            Próximo
+                        </span>
                     </button>
                 </div>
             </div>
         </section>
         <section name="card-produtos">
-            <div class="container" style="margin-top: 20px;">
+            <div class="container mt-3">
                 <div class="row row-cols-1 row-cols-md-3 g-4">
                     <div class="col">
                         <div class="card h-100">
-                            <img alt="Pontos da Fiel" class="card-img-top" src="./assets/quadro1.png" />
+                            <img alt="Pontos da Fiel" class="card-img-top img-fluid" src="./assets/quadro1.png" />
                             <div class="card-body">
-                                <h5 class="card-title">Acompanhe seus pontos</h5>
-                                <p class="card-text">Acompanhe sua pontuação e conheça a proposta demonstrativa do clube
-                                    de vantagens inspirado na torcida corinthiana.</p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100">
-                            <img alt="Vantagens para a Fiel" class="card-img-top" src="./assets/quadro2.png" />
-                            <div class="card-body">
-                                <h5 class="card-title">Vantagens para a Fiel</h5>
-                                <p class="card-text">Explore recompensas e novidades apresentadas na plataforma Fiel
-                                    Pontos.</p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100">
-                            <img alt="Experiências para a Fiel" class="card-img-top" src="./assets/quadro3.png" />
-                            <div class="card-body">
-                                <h5 class="card-title">Experiências para a Fiel</h5>
-                                <p class="card-text">Conheça uma proposta de experiências e benefícios para torcedores.
+                                <h5 class="card-title">
+                                    Acompanhe seus pontos
+                                </h5>
+                                <p class="card-text">
+                                    Acompanhe sua pontuação e conheça a proposta demonstrativa do clube de vantagens
+                                    inspirado na torcida corinthiana.
                                 </p>
                             </div>
                             <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img alt="Vantagens para a Fiel" class="card-img-top img-fluid"
+                                src="./assets/quadro2.png" />
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    Vantagens para a Fiel
+                                </h5>
+                                <p class="card-text">
+                                    Explore recompensas e novidades apresentadas na plataforma Fiel Pontos.
+                                </p>
+                            </div>
+                            <div class="card-footer">
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img alt="Experiências para a Fiel" class="card-img-top img-fluid"
+                                src="./assets/quadro3.png" />
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    Experiências para a Fiel
+                                </h5>
+                                <p class="card-text">
+                                    Conheça uma proposta de experiências e benefícios para torcedores.
+                                </p>
+                            </div>
+                            <div class="card-footer">
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="container" style="margin-top: 20px;">
+            <div class="container mt-3">
                 <div class="row row-cols-1 row-cols-md-3 g-4">
                     <div class="col">
                         <div class="card h-100">
-                            <img alt="Torcida" class="card-img-top" src="./assets/quadro4.png" />
+                            <img alt="Torcida" class="card-img-top img-fluid" src="./assets/quadro4.png" />
                             <div class="card-body">
-                                <h5 class="card-title">A paixão que nos une</h5>
-                                <p class="card-text">O futebol, a torcida e as experiências que fazem parte da paixão
-                                    alvinegra.</p>
+                                <h5 class="card-title">
+                                    A paixão que nos une
+                                </h5>
+                                <p class="card-text">
+                                    O futebol, a torcida e as experiências que fazem parte da paixão alvinegra.
+                                </p>
                             </div>
                             <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
                             </div>
                         </div>
                     </div>
                     <div class="col">
                         <div class="card h-100">
-                            <img alt="Arena" class="card-img-top" src="./assets/quadro5.png" />
+                            <img alt="Arena" class="card-img-top img-fluid" src="./assets/quadro5.png" />
                             <div class="card-body">
-                                <h5 class="card-title">Experiências de estádio</h5>
-                                <p class="card-text">Conheça conteúdos inspirados na experiência de acompanhar o
-                                    Corinthians.</p>
+                                <h5 class="card-title">
+                                    Experiências de estádio
+                                </h5>
+                                <p class="card-text">
+                                    Conheça conteúdos inspirados na experiência de acompanhar o Corinthians.
+                                </p>
                             </div>
                             <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
                             </div>
                         </div>
                     </div>
                     <div class="col">
                         <div class="card h-100">
-                            <img alt="Recompensas" class="card-img-top" src="./assets/quadro6.png" />
+                            <img alt="Recompensas" class="card-img-top img-fluid" src="./assets/quadro6.png" />
                             <div class="card-body">
-                                <h5 class="card-title">Recompensas demonstrativas</h5>
-                                <p class="card-text">Confira exemplos de recompensas que podem fazer parte de um clube
-                                    de pontos.</p>
+                                <h5 class="card-title">
+                                    Recompensas demonstrativas
+                                </h5>
+                                <p class="card-text">
+                                    Confira exemplos de recompensas que podem fazer parte de um clube de pontos.
+                                </p>
                             </div>
                             <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="container" style="margin-top: 20px;">
+            <div class="container mt-3">
                 <div class="row row-cols-1 row-cols-md-3 g-4">
                     <div class="col">
                         <div class="card h-100">
-                            <img alt="Futebol" class="card-img-top" src="./assets/quadro7.png" />
+                            <img alt="Futebol" class="card-img-top img-fluid" src="./assets/quadro7.png" />
                             <div class="card-body">
-                                <h5 class="card-title">Novidades do futebol</h5>
-                                <p class="card-text">Conteúdos demonstrativos sobre o universo do futebol e da torcida.
+                                <h5 class="card-title">
+                                    Novidades do futebol
+                                </h5>
+                                <p class="card-text">
+                                    Conteúdos demonstrativos sobre o universo do futebol e da torcida.
                                 </p>
                             </div>
                             <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
                             </div>
                         </div>
                     </div>
                     <div class="col">
                         <div class="card h-100">
-                            <img alt="Comunidade" class="card-img-top" src="./assets/quadro8.png" />
+                            <img alt="Comunidade" class="card-img-top img-fluid" src="./assets/quadro8.png" />
                             <div class="card-body">
-                                <h5 class="card-title">A força da Fiel</h5>
-                                <p class="card-text">Um espaço inspirado na união e na paixão dos torcedores.</p>
+                                <h5 class="card-title">
+                                    A força da Fiel
+                                </h5>
+                                <p class="card-text">
+                                    Um espaço inspirado na união e na paixão dos torcedores.
+                                </p>
                             </div>
                             <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
                             </div>
                         </div>
                     </div>
                     <div class="col">
                         <div class="card h-100">
-                            <img alt="Clube de pontos" class="card-img-top" src="./assets/quadro9.png" />
+                            <img alt="Clube de pontos" class="card-img-top img-fluid" src="./assets/quadro9.png" />
                             <div class="card-body">
-                                <h5 class="card-title">Fiel Pontos</h5>
-                                <p class="card-text">Uma proposta acadêmica de clube de vantagens inspirada no
-                                    Corinthians.</p>
+                                <h5 class="card-title">
+                                    Fiel Pontos
+                                </h5>
+                                <p class="card-text">
+                                    Uma proposta acadêmica de clube de vantagens inspirada no Corinthians.
+                                </p>
                             </div>
                             <div class="card-footer">
-                                <small class="text-body-secondary">Conteúdo demonstrativo Fiel Pontos</small>
+                                <small class="text-light">
+                                    Conteúdo demonstrativo Fiel Pontos
+                                </small>
                             </div>
                         </div>
                     </div>
@@ -260,77 +352,103 @@
             </div>
         </section>
         <section name="card-sobrenos">
-            <div class="container bg-teal-100" style="margin-top:20px;">
+            <div class="container bg-teal-100 mt-3">
                 <ul class="nav nav-tabs bg-light">
                     <li class="nav-item">
-                        <a aria-current="page" class="nav-link active" href="#infografico">Infográfico</a>
+                        <a aria-current="page" class="nav-link active" href="#infografico">
+                            Infográfico
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#historico">Histórico</a>
+                        <a class="nav-link" href="#historico">
+                            Histórico
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Equipe</a>
-                    </li>
-                    <li class="nav-item">
-                        <a aria-disabled="true" class="nav-link disabled">Contato</a>
+                        <a class="nav-link" href="#equipe">
+                            Equipe
+                        </a>
                     </li>
                 </ul>
-                <div class="card" id="infografico" style="width: 100%;">
-                    <div class="card mb-3" style="max-width: 100%;">
+                <div class="card w-100" id="infografico">
+                    <div class="card mb-3 w-100">
                         <div class="row g-0">
                             <div class="col-md-4">
-                                <img alt="Mecanica de Promoções" class="img-fluid rounded-start"
+                                <img alt="Mecanica de Promoções" class="img-fluid rounded-start img-fluid"
                                     src="./assets/info-grafico.png" width="100%" />
                             </div>
                             <div class="col-md-8">
                                 <div class="card-body">
-                                    <h5 class="card-title">Como funciona o Fiel Pontos</h5>
-                                    <p class="card-text">A plataforma apresenta uma proposta demonstrativa de clube de
-                                        pontos. Os registros, saldo e extrato são exemplos para fins acadêmicos.</p>
-                                    <p class="card-text"><small class="text-body-secondary">Atualiazado em 25 de
-                                            setembro de 2026</small></p>
+                                    <h5 class="card-title">
+                                        Como funciona o Fiel Pontos
+                                    </h5>
+                                    <p class="card-text">
+                                        A plataforma apresenta uma proposta demonstrativa de clube de pontos. Os
+                                        registros, saldo e extrato são exemplos para fins acadêmicos.
+                                    </p>
+                                    <p class="card-text">
+                                        <small class="text-light">
+                                            Atualiazado em 25 de
+                                            setembro de 2026
+                                        </small>
+                                    </p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="card" id="historico" style="width: 100%;">
-                    <div class="card mb-3" style="max-width: 100%;">
+                <div class="card w-100" id="historico">
+                    <div class="card mb-3 w-100">
                         <div class="row g-0">
                             <div class="col-md-4">
-                                <img alt="Mecanica de Promoções" class="img-fluid rounded-start"
+                                <img alt="Mecanica de Promoções" class="img-fluid rounded-start img-fluid"
                                     src="./assets/posts.jpeg" width="100%" />
                             </div>
                             <div class="col-md-8">
                                 <div class="card-body">
-                                    <h5 class="card-title">Novidades e conteúdos para a Fiel</h5>
-                                    <p class="card-text">Explore conteúdos demonstrativos e acompanhe a proposta de
-                                        vantagens inspirada na torcida corinthiana.</p>
-                                    <p class="card-text"><small class="text-body-secondary">Atualiazado em 25 de
-                                            setembro de 2026</small></p>
+                                    <h5 class="card-title">
+                                        Novidades e conteúdos para a Fiel
+                                    </h5>
+                                    <p class="card-text">
+                                        Explore conteúdos demonstrativos e acompanhe a proposta de vantagens inspirada
+                                        na torcida corinthiana.
+                                    </p>
+                                    <p class="card-text">
+                                        <small class="text-light">
+                                            Atualiazado em 25 de
+                                            setembro de 2026
+                                        </small>
+                                    </p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="card" id="equipe" style="width: 100%;">
+                <div class="card w-100" id="equipe">
                     <div class="card-body text-center">
-                        <h3>A paixão que une a Fiel</h3>
-                        <p class="card-text">Fiel Pontos é uma proposta demonstrativa de clube de vantagens inspirada no
-                            Corinthians, reunindo pontos, conteúdos e recompensas em uma única plataforma.</p>
+                        <h3>
+                            A paixão que une a Fiel
+                        </h3>
+                        <p class="card-text">
+                            Fiel Pontos é uma proposta demonstrativa de clube de vantagens inspirada no Corinthians,
+                            reunindo pontos, conteúdos e recompensas em uma única plataforma.
+                        </p>
                     </div>
                 </div>
             </div>
         </section>
     </main>
     <footer>
-        <script src="./engine/index.js"></script>
+        <script src="./engine/index.js">
+        </script>
         <script crossorigin="anonymous"
             integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js">
+            </script>
         <script crossorigin="anonymous"
             integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
-            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js">
+            </script>
     </footer>
 </body>
 
